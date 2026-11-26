@@ -581,9 +581,10 @@ a{
     /* gap: 10px; */
 
     margin-top: 2%;
+    /* padding-bottom: 500%; */
 
 
-    height: 400px;
+    height: 500px;
 }
 .cont-2{
     /* display: flex; */
@@ -600,7 +601,7 @@ a{
     width: 100%;
     padding-left: 2%;
     padding-right: 1%;
-    padding-bottom: 1%;
+    padding-bottom: 3%;
 
     background: 
     linear-gradient(
@@ -1795,12 +1796,15 @@ a{
     padding-left: 3%;
 }
     .lets-connect-container{
-    width: 85%;
+    width: 86%;
 
     margin-left: 1%;
     padding-left: 11%;
     padding-right: 1%;
     padding-top: -1%;
+    padding-bottom: 10%;
+}
+.contact-help-container{
     padding-bottom: 10%;
 }
 }
