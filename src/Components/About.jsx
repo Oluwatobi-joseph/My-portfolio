@@ -8,17 +8,45 @@ export default function About() {
       <div className="about-grid">
         <div className="about-lead"><p className="eyebrow">THE PERSON BEHIND THE WORK</p><h2>Creative by instinct.<br /><em>Strategic by nature.</em></h2></div>
         <div className="about-copy">
-          <p className="large-copy">I’m a graphic designer and product manager with an eye for visual detail and a mind for how things work.</p>
-          <p>I enjoy turning ideas into clear, engaging visual experiences. From brand identity and product packaging to digital communication, I approach each brief by first understanding the purpose behind it, the people it is meant to reach and the feeling it should leave behind.</p>
+          <p className="large-copy">
+            I’m a multidisciplinary creative, product manager and
+            product manager with an eye for visual detail and a
+            mind for how things work. 
+            </p>
+          <p>I enjoy turning ideas into clear, engaging visual 
+            experiences. From brand identity and product packaging to 
+            digital communication, I approach each brief by first 
+            understanding the purpose behind it, the people it is meant 
+            to reach and the feeling it should leave behind.</p>
           <p>My work brings together creativity and organisation. I care about the small design decisions that make a visual feel considered, but I also value the planning, collaboration and problem-solving that help an idea move from an early thought to a finished outcome.</p>
-          <p>I use tools such as Canva as part of my creative process, while keeping the thinking, direction and execution intentional. I believe the tool is only one part of the work; the idea and the care behind it are what make the difference.</p>
+          <p>
+            As a creative director and product manager, I lead ideas from
+            concept to delivery. I shape the vision, guide the creative
+            direction, and make sure every design, product and experience
+            stays true to the story it is meant to tell.  
+          </p>
           <div className="signature-line"><span>FASE</span><small>CREATIVE DIRECTOR / PRODUCT MANAGER</small></div>
         </div>
       </div>
       <div className="strengths-grid">
-        <article className="strength-card"><FiLayers /><span>01</span><h3>Visual storytelling</h3><p>Building visual languages that communicate clearly and give ideas a recognisable character.</p></article>
-        <article className="strength-card"><FiTarget /><span>02</span><h3>Product thinking</h3><p>Looking beyond the surface to understand users, goals, priorities and the experience as a whole.</p></article>
-        <article className="strength-card"><FiCompass /><span>03</span><h3>Organised execution</h3><p>Bringing structure to creative work through thoughtful planning, consistency and attention to detail.</p></article>
+        <article className="strength-card"><FiLayers />
+        <span>01</span><h3>Visual Design & Art Direction</h3>
+        <p>
+          developing and directing visual assets, compositions, 
+          campaigns and presentations.   
+          </p></article>
+        <article className="strength-card"><FiTarget />
+        <span>02</span><h3>Product Management</h3>
+        <p>
+          organising tasks, timelines, feedback, coordinaton, and 
+          delivery so creative work moves forward
+          </p></article>
+        <article className="strength-card"><FiCompass />
+        <span>03</span><h3>Brand Development</h3>
+        <p>
+          helping ideas and businesses express a recognisable identity
+          and coherent message.
+          </p></article>
       </div>
     </section>
   </>);
