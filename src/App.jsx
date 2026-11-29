@@ -1,16 +1,16 @@
 import React, { useEffect, useState } from "react";
 import { navItems } from "./data/projects";
-import { Header, Sidebar } from "./components/Navigation";
-import Hero from "./components/Hero";
-import IntroStrip from "./components/IntroStrip";
-import About from "./components/About";
-import Portfolio from "./components/Portfolio";
-import Process from "./components/Process";
-import Education from "./components/Education";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import { Header, Sidebar } from "./Components/Navigation";
+import Hero from "./Components/Hero";
+import IntroStrip from "./Components/IntroStrip";
+import About from "./Components/About";
+import Portfolio from "./Components/Portfolio";
+import Process from "./Components/Process";
+import Education from "./Components/Education";
+import Contact from "./Components/Contact";
+import Footer from "./Components/Footer";
 import "./styles.css"
-import { MenuOverlay, ProjectModal } from "./components/Overlays";
+import { MenuOverlay, ProjectModal } from "./Components/Overlays";
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
